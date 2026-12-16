@@ -1,0 +1,9 @@
+project: savantenvs/SoftGLRender
+target: fuzz_load_gltf
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_load_gltf/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_load_gltf
+    libfuzzer: true
+    timeout: 10

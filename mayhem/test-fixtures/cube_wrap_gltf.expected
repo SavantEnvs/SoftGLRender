@@ -1,0 +1,5 @@
+model ok=1 meshes=1 prims=12 verts=36
+aabb min=-1.000,-1.000,-1.000 max=1.000,1.000,1.000
+mesh depth=0 prims=12 verts=36 indices=36 shading=3 alpha=0 doubleSided=0
+  tex type=1 size=512x512 wrap=2,1
+  tex type=5 size=512x512 wrap=2,1

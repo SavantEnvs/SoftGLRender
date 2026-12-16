@@ -1,0 +1,9 @@
+project: savantenvs/SoftGLRender
+target: fuzz_read_image
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_read_image/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_read_image
+    libfuzzer: true
+    timeout: 10
